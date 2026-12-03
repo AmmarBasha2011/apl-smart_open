@@ -205,7 +205,6 @@ SMART_OPEN_CONSTS = {
     "سمارت_أوبن_ترانسبورت_NO_ستشيم": "smart_open.transport.NO_SCHEME",
     "سمارت_أوبن_ترانسبورت_TYPE_تشيكينج": "smart_open.transport.TYPE_CHECKING",
     "سمارت_أوبن_جكس_TYPE_تشيكينج": "smart_open.gcs.TYPE_CHECKING",
-    "سمارت_أوبن_جكس_ميسينج_DEPS": "smart_open.gcs.MISSING_DEPS",
     "سمارت_أوبن_دوكتولس_LPAD": "smart_open.doctools.LPAD",
     "سمارت_أوبن_دوكتولس_TYPE_تشيكينج": "smart_open.doctools.TYPE_CHECKING",
     "سمارت_أوبن_دوكتولس_بلاسيهولدير": "smart_open.doctools.PLACEHOLDER",
