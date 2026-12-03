@@ -24,7 +24,7 @@ pip install smart-open
 
 ## الكلمات اللي بتضيفها
 
-**229 عنصراً عربياً** (الدوال: 184، الثوابت: 45).
+**228 عنصراً عربياً** (الدوال: 184، الثوابت: 44).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -221,7 +221,6 @@ pip install smart-open
 | `سمارت_أوبن_ترانسبورت_NO_ستشيم` | `smart_open.transport.NO_SCHEME` | ثابت |
 | `سمارت_أوبن_ترانسبورت_TYPE_تشيكينج` | `smart_open.transport.TYPE_CHECKING` | ثابت |
 | `سمارت_أوبن_جكس_TYPE_تشيكينج` | `smart_open.gcs.TYPE_CHECKING` | ثابت |
-| `سمارت_أوبن_جكس_ميسينج_DEPS` | `smart_open.gcs.MISSING_DEPS` | ثابت |
 | `سمارت_أوبن_دوكتولس_LPAD` | `smart_open.doctools.LPAD` | ثابت |
 | `سمارت_أوبن_دوكتولس_TYPE_تشيكينج` | `smart_open.doctools.TYPE_CHECKING` | ثابت |
 | `سمارت_أوبن_دوكتولس_بلاسيهولدير` | `smart_open.doctools.PLACEHOLDER` | ثابت |
