@@ -1,3 +1,5 @@
+Last updated: 2026-12-03
+
 # مكتبة smart_open للغة APL
 
 فتح ملفات عن بعد. كلمات عربية للغة APL تلف حزمة Python الحقيقية `smart_open`.
